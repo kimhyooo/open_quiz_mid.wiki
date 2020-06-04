@@ -8,7 +8,7 @@ Git hub에 커밋한 오픈 소스에 대한 소개
 + 몇 문항 남았는지 넣음 (ex. 2/10)
 + 3개의 버전에서 Easy버전을 눌렀을 때만 힌트를 제공한다.
 + Hard버전은 1분, Normal버전 1분30초, Easy버전 3분으로 타이머를 구현  했고 타이머가 끝나면 튕기도록 했음.
-++ https://github.com/kimhyooo/open_quiz_mid/commit/a6f53a234351400eba2e3f3aacd90e4380664284
+  + https://github.com/kimhyooo/open_quiz_mid/commit/a6f53a234351400eba2e3f3aacd90e4380664284
 ### 김혜진(khjin)
 + 데이터베이스를 추가하여 테이블을 생성. 새로 퀴즈를 만드고 데이터베이스에 그 정보를 저장 할 수 있도록 하였다.
 + 새로 만든 퀴즈를 직접 풀어볼 수 있도록 테이블에 저장된 정보를 가져와 화면에 표출 될 수 있도록 하였다.
