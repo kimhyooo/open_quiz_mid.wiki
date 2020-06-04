@@ -2,7 +2,7 @@
 Git hub에 커밋한 오픈 소스에 대한 소개
 
 ### 김현지(kimhyooo)
-+ 애니메이션 스플래쉬 추가   [애니메이션 스플래쉬 커밋](https://github.com/kimhyooo/open_quiz_mid/commit/618184ec6766ef2d01bf07cbad3818bd7e26eb5e)
++ [애니메이션 스플래쉬 추가](https://github.com/kimhyooo/open_quiz_mid/commit/618184ec6766ef2d01bf07cbad3818bd7e26eb5e)
 + 한 화면에 한 문제씩 나오도록 구현
 + 현재 점수가 몇 점인지 문제를 풀면 바로 보이도록
 + 몇 문항 남았는지 넣음 (ex. 2/10)
