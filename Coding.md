@@ -25,3 +25,6 @@ Git hub에 커밋한 오픈 소스에 대한 소개
 ### 최재형(Choi)
 + 명예의 전당 버튼을 추가해서 각 버전 별 랭킹 Top3를 볼 수 있다.
 + 문제 다 풀고 몇 문제 맞췄는지 보여주고 Top3랭킹을 볼 수 있다.
+  + https://github.com/kimhyooo/open_quiz_mid/commit/e2d38f8dec9956ec47e9daa100b9aaf1af054f8a
+  + https://github.com/kimhyooo/open_quiz_mid/commit/399bf443538d20ce8ef2403094683c5fc6550d79
+  + https://github.com/kimhyooo/open_quiz_mid/commit/57392d68f0b5e525c81b573bb07d1d91de8ea43e
