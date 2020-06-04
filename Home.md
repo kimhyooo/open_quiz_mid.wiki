@@ -17,10 +17,6 @@
 + 김혜진 : khjin
 + 최재형 : Choi
 --------
-### 용어목록
-* 용어1
-* 용어2
-  * 용어 2-1
 # 문서링크
 [Test] (http://github.com/kimhyooo/hahahaha)
 [미생성 문서1] (http://github.com/kimhyooo/hahahaha/wiki/미생성)
