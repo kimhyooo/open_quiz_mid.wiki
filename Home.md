@@ -19,3 +19,6 @@
 --------
 ## 배경음악
 + [셀바이뮤직](https://www.sellbuymusic.com/)
+
+## README.md 
++ [README.md 보러가기](https://github.com/kimhyooo/open_quiz_mid)
